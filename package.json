@@ -19,7 +19,7 @@
     "build:exe:linux": "nexe dist/index.js -t linux-x64-18.0.0 -o ddns-updater-linux"
   },
   "dependencies": {
-    "@types/node": "^20.11.24",
+    "@types/node": "^25.3.3",
     "dotenv": "^16.5.0",
     "node-fetch": "^3.3.2",
     "ts-node": "^10.9.2",
